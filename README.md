@@ -1,9 +1,13 @@
-Hello World
+Hello World,
 I'm Panagiotis Batsos. 
 
-I'm an undergraduate student (3rd year) at the University of West Attica (Athens , Greece) , studying Informatics and Computer Engineering.
+I'm a Junior Backend Engineer and a 3rd-year Computer Engineering student at the University of West Attica (UNIWA). 
+I build Java-based backend applications with a strong interest in data consistency patterns and Event-Driven systems.
 
-- 🛠️ **Familiar with:** MySQL , Java , C++ (basics)
-- 💻 **Currently learning:** Spring Boot
-- 🚀 **Future focus:** IoT (Internet of Things)
-- 📧 **Reach me at:** [panagiotismpatsos@gmail.com](mailto:panagiotismpatsos@gmail.com)
+### 🛠 Tech Stack
+* **Languages:** Java, C++, SQL (PostgreSQL, MySQL)
+* **Frameworks & Tools:** Spring Boot, Spring Data JPA, Spring Security
+* 
+### 📫 Reach me at:
+* **Email:** panagiotismpatsos@gmail.com
+* **LinkedIn:** [Panagiotis Batsos](https://www.linkedin.com/in/panagiotis-batsos-85b610374/)
